@@ -4,7 +4,7 @@ Travelsy is a modern **Figma design template** for a travel agency website. It f
 
 ## Project Screenshot
 
-![Travelsy Screenshot](./src/127.0.0.1_5500_index.html.png)  
+![Travelsy Screenshot](./src/assets/127.0.0.1_5500_index.html.png)  
 
 
 ## Figma File
